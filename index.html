@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Street Wok | อาหารผัดกระทะร้อน ปรุงสดใหม่ทุกจานต่อจาน</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Chonburi&family=Prompt:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Sticky Navigation Bar -->
+  <header class="navbar" id="top">
+    <div class="container nav-container">
+      <a href="#top" class="brand-logo" aria-label="Street Wok หน้าแรก">
+        <img src="images/logo.png" alt="โลโก้ Street Wok" />
+        <span class="brand-name">Street Wok</span>
+      </a>
+
+      <button
+        class="hamburger"
+        id="hamburgerBtn"
+        type="button"
+        aria-label="เปิดหรือปิดเมนูนำทาง"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="เมนูหลัก">
+        <ul class="nav-links">
+          <li><a href="#features" class="nav-link">จุดเด่น</a></li>
+          <li><a href="#menu" class="nav-link">เมนูแนะนำ</a></li>
+          <li><a href="#promotion" class="nav-link">โปรโมชั่น</a></li>
+          <li><a href="#contact" class="nav-link">สั่งซื้อ</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-primary nav-cta">สั่งซื้อเลย</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-badge">ไฟแรงถึงเครื่อง • ปรุงสดใหม่จานต่อจาน</span>
+          <h1 class="hero-title">Street Wok</h1>
+          <p class="hero-subtitle">
+            อาหารผัดกระทะร้อนปรุงสดใหม่ทุกจานต่อจาน หอมกลิ่นกระทะ รสชาติจัดจ้านถึงใจ
+            พร้อมเสิร์ฟความอร่อยให้คุณทุกมื้อ
+          </p>
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-primary">ดูเมนูแนะนำ</a>
+            <a href="#promotion" class="btn btn-outline-light">ดูโปรโมชั่นสุดฮิต</a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img src="images/banner.jpg" alt="แบนเนอร์ร้าน Street Wok" class="hero-banner-img" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section section-padding" id="features">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">WHY STREET WOK</span>
+          <h2 class="section-title">ความใส่ใจในทุกกระทะ</h2>
+          <p class="section-desc">
+            เราให้ความสำคัญตั้งแต่การคัดสรรวัตถุดิบไปจนถึงการผัดด้วยไฟแรง เพื่อให้ได้รสชาติที่สดใหม่เสมอ
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon-wrap">
+              <img src="images/icon-01.png" alt="ไอคอนปรุงสดใหม่จานต่อจาน" />
+            </div>
+            <h3 class="feature-title">ปรุงสดใหม่จานต่อจาน</h3>
+            <p class="feature-text">
+              ผัดด้วยกระทะร้อนไฟแรงตามออเดอร์ รักษาความกรอบของผักและความหอมของเครื่องปรุงครบถ้วน
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon-wrap">
+              <img src="images/icon-02.png" alt="ไอคอนวัตถุดิบสดสะอาด" />
+            </div>
+            <h3 class="feature-title">วัตถุดิบสดสะอาด คัดคุณภาพ</h3>
+            <p class="feature-text">
+              เลือกใช้วัตถุดิบสดใหม่ทุกวัน ผ่านการล้างและเตรียมอย่างพิถีพิถันเพื่อความมั่นใจในทุกคำ
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon-wrap">
+              <img src="images/icon-03.png" alt="ไอคอนครบคุณค่าและรสชาติกลมกล่อม" />
+            </div>
+            <h3 class="feature-title">รสชาติกลมกล่อม ครบเครื่อง</h3>
+            <p class="feature-text">
+              ปรุงรสด้วยสูตรเฉพาะของ Street Wok ผสานความอร่อยแบบสตรีทฟู้ดไทยแท้ที่ทานได้ไม่รู้เบื่อ
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Menu Section -->
+    <section class="menu-section section-padding" id="menu">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">SIGNATURE DISHES</span>
+          <h2 class="section-title">เมนูซิกเนเจอร์ห้ามพลาด</h2>
+          <p class="section-desc">
+            คัดสรรจานเด่นที่ลูกค้าสั่งซ้ำมากที่สุด ปรุงร้อนๆ ส่งตรงจากกระทะถึงมือคุณ
+          </p>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-img-wrap">
+              <img src="images/product-01.jpg" alt="ผัดไทยกุ้งสด ตำรับไทยแท้" />
+              <span class="price-badge">70.-</span>
+            </div>
+            <div class="product-body">
+              <div class="product-top">
+                <h3 class="product-title">ผัดไทยกุ้งสด</h3>
+                <span class="product-rating">★ ยอดนิยม</span>
+              </div>
+              <p class="product-desc">
+                เส้นเหนียวนุ่มผัดซอสสูตรกลมกล่อม หอมกลิ่นกระทะ พร้อมกุ้งสดตัวโต เคียงถั่วงอก ต้นหอม และมะนาวสด
+              </p>
+              <div class="product-footer">
+                <span class="product-price">70 บาท</span>
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm select-dish-btn"
+                  data-dish="ผัดไทยกุ้งสด (70 บาท)"
+                >
+                  สั่งซื้อเลย
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-img-wrap">
+              <img src="images/product-02.jpg" alt="หมึกผัดไข่เค็ม" />
+              <span class="price-badge">150.-</span>
+            </div>
+            <div class="product-body">
+              <div class="product-top">
+                <h3 class="product-title">หมึกผัดไข่เค็ม</h3>
+                <span class="product-rating">★ แนะนำ</span>
+              </div>
+              <p class="product-desc">
+                ปลาหมึกชิ้นพอดีคำเด้งสู้ฟัน คลุกเคล้าซอสไข่เค็มเข้มข้นมันนัว เพิ่มความจัดจ้านด้วยพริกและต้นหอม
+              </p>
+              <div class="product-footer">
+                <span class="product-price">150 บาท</span>
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm select-dish-btn"
+                  data-dish="หมึกผัดไข่เค็ม (150 บาท)"
+                >
+                  สั่งซื้อเลย
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Promotion Section -->
+    <section class="promotion-section section-padding" id="promotion">
+      <div class="container promo-grid">
+        <div class="promo-media">
+          <img src="images/promotion.jpg" alt="โปรโมชั่นเมนูสุดฮิต Street Wok" class="promo-img" />
+        </div>
+
+        <div class="promo-content">
+          <span class="promo-tag">HOT DEAL • ราคาพิเศษ</span>
+          <h2 class="promo-title">ไม่ควรพลาด เมนูสุดฮิต!!</h2>
+          <p class="promo-text">
+            จัดเต็มความอร่อยกับเมนูขายดีในราคาสุดคุ้ม ทั้งปลากะพงทอดน้ำปลา ผัดไทยกุ้งสด และหมึกผัดไข่เค็ม
+            รีบกดรับสิทธิ์หรือสั่งจองความอร่อยก่อนหมดช่วงโปรโมชั่น
+          </p>
+
+          <ul class="promo-highlights">
+            <li><span class="highlight-pill">40.-</span> ผัดไทยกุ้งสด ราคาพิเศษ</li>
+            <li><span class="highlight-pill">99.-</span> ปลากะพงทอดน้ำปลา และหมึกผัดไข่เค็ม</li>
+          </ul>
+
+          <div class="promo-actions">
+            <button
+              type="button"
+              class="btn btn-accent select-dish-btn"
+              id="promoClaimBtn"
+              data-dish="เซตโปรโมชั่นเมนูสุดฮิต Street Wok"
+            >
+              รับสิทธิ์โปรโมชั่นเลย
+            </button>
+            <a href="#contact" class="btn btn-outline-light">สอบถามรายละเอียด</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Order & Footer Section -->
+  <footer class="footer-section" id="contact">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo-row">
+            <img src="images/logo.png" alt="โลโก้ Street Wok" class="footer-logo" />
+            <div>
+              <h2 class="footer-brand-name">Street Wok</h2>
+              <p class="footer-slogan">อาหารผัดกระทะร้อน ปรุงสดใหม่ทุกจานต่อจาน</p>
+            </div>
+          </div>
+          <p class="footer-note">
+            พร้อมให้บริการทั้งทานที่ร้าน สั่งกลับบ้าน และเดลิเวอรี ปรุงใหม่ร้อนๆ ทุกออเดอร์
+          </p>
+        </div>
+
+        <div class="footer-contact">
+          <h3 class="footer-heading">ช่องทางสั่งซื้อและติดต่อ</h3>
+          <ul class="contact-list">
+            <li>
+              <span class="contact-label">โซเชียล / ออเดอร์:</span>
+              <a href="#contact" class="contact-link">@Street Wok</a>
+            </li>
+            <li>
+              <span class="contact-label">โทรศัพท์:</span>
+              <a href="tel:1234567890" class="contact-link">123-456-7890</a>
+            </li>
+          </ul>
+          <div class="footer-cta-row">
+            <a href="tel:1234567890" class="btn btn-primary">โทรสั่งอาหาร</a>
+            <button type="button" class="btn btn-outline-light" id="openOrderBoxBtn">
+              รายการที่เลือก (<span id="selectedCount">0</span>)
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Selected Order Summary Box -->
+      <div class="order-summary-box" id="orderSummaryBox" hidden>
+        <div class="order-summary-header">
+          <h3>รายการที่คุณสนใจสั่งซื้อ</h3>
+          <button type="button" class="clear-btn" id="clearOrdersBtn">ล้างรายการ</button>
+        </div>
+        <ul class="selected-items-list" id="selectedItemsList"></ul>
+        <p class="order-hint">
+          แจ้งรายการนี้ผ่านช่องทาง <strong>@Street Wok</strong> หรือโทร <strong>123-456-7890</strong> เพื่อยืนยันออเดอร์ได้เลยครับ
+        </p>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear"></span> Street Wok. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
